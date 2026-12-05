@@ -84,15 +84,12 @@ Embedded FE now ships the typography styles it actually uses (`body-md`, `body-s
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - CI (`test.yml`, `release.yml`): Node version now read from `.node-version` (24.20.0) instead of pinned `22`
 - New `.npmrc`: `min-release-age=7`, `save-exact=true`, `package-lock=true`
 - New property file `src/properties/web/embedded-fe/typography.ts`
 - `embedded-fe-dictionary.config.js`: adds the Embedded FE typography source
-
-</details>
 
 ## ✨ [1.1.0](https://github.com/duckduckgo/design-tokens/releases/tag/v1.1.0) - 2026.11.12
 
@@ -145,14 +142,11 @@ Fixes the typography outputs from 1.0.0. SERP's `build/serp/font.js` now ships t
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `src/formats/serp-font-js.js`: outputs every typography token as-is. The style-name allowlist and the `includeAllTypography` / `topComment` options are removed.
 - `serp-style-dictionary.config.js`: drops the `serp/full-font-stack.js` output
 - `static-pages-dictionary.config.js`: the `typography.scss` typestack matcher now also picks up `static-pages/typography.*` tokens
-
-</details>
 
 ## ✨ [1.0.0](https://github.com/duckduckgo/design-tokens/releases/tag/v1.0.0) - 2026.11.02
 
@@ -300,15 +294,12 @@ Embedded FE consumers should not use this version.
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New `src/properties/web/static-pages/typography.ts`: marketing type scale (display, title, lead, body, footnote, overline)
 - `src/properties/web/serp/typography.ts`: adds the product type scale (title, headline, body, body-long, footnote)
 - `src/properties/web/base/typography.ts`: reduced to the shared `label-01`–`label-04` styles
 - `src/properties/web/shared-components/button.ts`: buttons reference `label-*` instead of `button-label-*`
-
-</details>
 
 ## ✨ [0.47.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.47.0) - 2026.10.29
 
@@ -329,12 +320,9 @@ The `serp-organic` font style added in 0.46.0 now also ships in `build/serp/font
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `src/formats/serp-font-js.js`: adds `serp-organic` to the styles included in `font.js`
-
-</details>
 
 ## ✨ [0.46.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.46.0) - 2026.10.29
 
@@ -375,14 +363,11 @@ SERP font sizes and line heights are back in px. The rem conversion has been rem
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Removed transform `src/transforms/serp-font-rem.js`
 - `serp-style-dictionary.config.js`: drops the font rem transform and the `serpFontPx` platform
 - New source file `src/properties/web/serp/typography.ts` (SERP organic font definitions)
-
-</details>
 
 ## ✨ [0.45.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.45.0) - 2026.10.21
 
@@ -431,8 +416,7 @@ The `desktop-browsers` platform has been renamed to `embedded-fe` in preparation
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Node: `"node": "24"` field replaced by `engines.node` `>=24.20.0` and a `.node-version` file (`24.20.0`)
 - Renamed config `desktop-browsers-dictionary.config.js` > `embedded-fe-dictionary.config.js`, and the `build:dictionary`, `lint` and `lint:fix` scripts updated to match
@@ -442,8 +426,6 @@ The `desktop-browsers` platform has been renamed to `embedded-fe` in preparation
 - Removed the `xl` size from `src/properties/web/shared-components/button.ts` and `icon-button.ts`
 - Removed unused `verify-tokens.js`
 - Added `CHANGELOG.md` and the changelog skill. Release instructions added to the README
-
-</details>
 
 ## ✨ [0.44.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.44.0) - 2026.09.11
 
@@ -471,14 +453,11 @@ SERP rem output now applies to font values only. Spacing, radius, button and ico
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Renamed transform `src/transforms/serp-size-rem.js` > `src/transforms/serp-font-rem.js`, which now converts only tokens in the `font` group
 - `serp-style-dictionary.config.js`: uses the `serp-font-rem` transform and adds a `serpFontPx` platform that builds `serp/font-in-px.js` without the rem transform
 - `src/formats/serp-base-tokens-js.js`: reads `token.value` again for string values, removing the `$value` lookup added in 0.43.1
-
-</details>
 
 ## ✨ [0.43.1](https://github.com/duckduckgo/design-tokens/releases/tag/v0.43.1) - 2026.09.10
 
@@ -500,14 +479,11 @@ SERP sizes above 2px now ship in rem instead of px, scaled for SERP's 90% base f
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New transform `src/transforms/serp-size-rem.js`, which converts px values above 2px to rem using a 14.4px base
 - `serp-style-dictionary.config.js`: registers the `serp/size/rem` transform and applies it to the `serp` platform
 - `src/formats/serp-base-tokens-js.js`: reads the transformed `$value` for string values so the rem conversion reaches the JS outputs
-
-</details>
 
 ## ✨ [0.43.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.43.0) - 2026.09.10
 
@@ -527,13 +503,10 @@ The build now runs on Node 24 and style-dictionary 5 ([#44](https://github.com/d
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Node 22 > 24
 - `style-dictionary` ^4.3.0 > ^5.5.3
-
-</details>
 
 ## ✨ [0.42.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.42.0) - 2026.08.19
 
@@ -675,12 +648,9 @@ SERP gets a `link-header` theme color for both light and dark themes ([#39](http
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Moved the SERP link colors from `src/properties/web/serp/colors.ts` into `src/properties/web/serp/theme-colors.ts` and removed `colors.ts`
-
-</details>
 
 ## ✨ [0.37.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.37.0) - 2026.08.11
 
@@ -839,13 +809,10 @@ Desktop-browsers New Tab Page tokens now live in a single `build/desktop-browser
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Moved `src/properties/web/desktop-browsers/next-steps-badge.ts` > `src/properties/web/desktop-browsers/ntp.ts`, which adds the dismiss button tokens
 - `desktop-browsers-dictionary.config.js`: builds `desktop-browsers/ntp.css` from `ntp.ts` instead of `next-steps-badge.css`, and leaves NTP tokens out of `tokens.css`
-
-</details>
 
 ## ✨ [0.32.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.32.0) - 2026.07.23
 
@@ -862,13 +829,10 @@ Desktop browsers get semantic tokens for the next-steps badge in a new `build/de
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New property file `src/properties/web/desktop-browsers/next-steps-badge.ts`
 - `desktop-browsers-dictionary.config.js`: builds `desktop-browsers/next-steps-badge.css` as a standalone file and leaves those tokens out of `tokens.css`
-
-</details>
 
 ## ✨ [0.31.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.31.0) - 2026.07.09
 
@@ -896,14 +860,11 @@ Desktop-browsers `tokens.css` no longer ships the legacy SDS `--ds-color-palette
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `desktop-browsers-dictionary.config.js`: drops `serp-legacy/sds-colors` from the sources and adds `src/properties/web/base/*`
 - Removed property file `src/properties/web/serp-legacy/sds-colors.ts`
 - New scripts `scripts/extract-figma-color-json.js` and `scripts/extract-example-token-json.js`, which extract token JSON from the Figma exports added under `colorsfromfigma/` and `examples/`
-
-</details>
 
 ## ✨ [0.30.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.30.0) - 2026.06.25
 
@@ -965,12 +926,9 @@ The mandarin palette moves to warmer, more orange tints, which updates the whole
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Color changes in `src/properties/web/base/colors.ts`, `src/properties/web/theme/colors.ts` and `src/properties/web/theme/theme-colors.ts`
-
-</details>
 
 ## ✨ [0.29.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.29.0) - 2026.06.15
 
@@ -1011,12 +969,9 @@ Button padding is tighter at the xxs, xs, sm and md sizes. The xl icon button ha
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Value changes in `src/properties/web/shared-components/button.ts` and `src/properties/web/shared-components/icon-button.ts`
-
-</details>
 
 ## ✨ [0.28.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.28.0) - 2026.06.05
 
@@ -1056,13 +1011,10 @@ SERP `font.js` now includes the xxl, xl and sm body styles. Unused Duck.ai extra
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `src/formats/serp-font-js.js`: passes every `body-*` style through instead of only the mapped ones
 - Removed the deprecated tokens from `src/properties/web/duckai/colors.ts` and `src/properties/web/duckai/box-shadow.ts`
-
-</details>
 
 ## ✨ [0.27.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.27.0) - 2026.05.29
 
@@ -1140,13 +1092,10 @@ The red palette and destructive colors are updated, and there is a new `input-pr
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New property file `src/properties/web/serp/theme-colors.ts`: SERP surface and dark input overrides that follow the Default (Web Product) theme in Figma
 - Color changes in `src/properties/web/base/colors.ts`, `src/properties/web/theme/colors.ts` and `src/properties/web/theme/theme-colors.ts`
-
-</details>
 
 ## ✨ [0.26.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.26.0) - 2026.05.12
 
@@ -1184,12 +1133,9 @@ Dark theme accents are one step darker in the pondwater ramp, in the default dar
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Color changes in `src/properties/web/theme/theme-colors.ts` and `src/properties/web/theme/motif-colors.ts`
-
-</details>
 
 ## ✨ [0.25.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.25.0) - 2026.04.29
 
@@ -1289,12 +1235,9 @@ This release adds `surface-contrast`, `control-subtle` border colors and `status
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Color changes in `src/properties/web/base/colors.ts`, `src/properties/web/theme/colors.ts`, `src/properties/web/theme/theme-colors.ts`, `src/properties/web/theme/motif-colors.ts` and `src/properties/web/desktop-browsers/onboarding.ts`
-
-</details>
 
 ## ✨ [0.24.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.24.0) - 2026.04.24
 
@@ -1329,15 +1272,12 @@ SERP theme outputs now include link colors, and `space.js` ships px values plus 
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `serp-style-dictionary.config.js`: the `space.js` section uses the `raw` value format instead of `rem`, and maps `space.px-in-rem` to `--ds-px-in-rem`
 - `src/formats/serp-base-tokens-js.js`: adds a `pathNameOverrides` section option for output names
 - `src/formats/serp-themes-js.js`: merges SERP theme overrides from `web/serp/colors` over the base theme, and groups the link tokens together
 - New property file `src/properties/web/serp/space.ts` (`pxInRem`), and SERP link colors added to `src/properties/web/serp/colors.ts`
-
-</details>
 
 ## ✨ [0.23.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.23.0) - 2026.04.22
 
@@ -1365,13 +1305,10 @@ SERP button and icon-button tokens now ship as CSS custom properties (`button.cs
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New script `scripts/generate-types-shared.js` with the shared type-generation logic; `generate-serp-types.js` and `generate-duckai-types.js` now use it and emit key union types
 - `serp-style-dictionary.config.js`: builds `button.css` and `icon-button.css` with the `css/variables` format instead of the shared-component JS entries, and filters `theme/motif-colors` out of `tokens.json`
-
-</details>
 
 ## ✨ [0.22.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.22.0) - 2026.04.22
 
@@ -1397,27 +1334,21 @@ Duck.ai extra colors now ship as a JS module (`build/duckai/extra-colors.js`) in
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New script `scripts/generate-duckai-types.js` and package script `build:duckai-types`, run at the end of `build:dictionary`
 - `scripts/generate-serp-types.js`: writes one `.d.ts` per SERP JS output and deletes the old `design-tokens-serp.d.ts`
 - Renamed format `src/formats/duckai-extracolors-ts.js` > `src/formats/duckai-extracolors-js.js`
 - `duckai-style-dictionary.config.js`: builds `duckai/extra-colors.js` with the JS format
 
-</details>
-
 ## ✨ [0.21.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.21.0) - 2026.04.22
 
 SERP JS outputs now come with TypeScript declarations, so `@duckduckgo/design-tokens/build/serp/*` imports are typed. No token values changed ([#21](https://github.com/duckduckgo/design-tokens/pull/21)).
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New output `build/serp/design-tokens-serp.d.ts`: module declarations for the 10 SERP JS outputs (`button`, `color-palette`, `colors-dark`, `colors-light`, `font`, `full-font-stack`, `icon-button`, `radius`, `space`, `zindex`)
 - New script `scripts/generate-serp-types.js` and package script `build:serp-types`, run at the end of `build:dictionary`
-
-</details>
 
 ## ✨ [0.20.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.20.0) - 2026.04.22
 
@@ -1467,8 +1398,7 @@ SERP outputs switch from TypeScript to plain JS modules with default exports, an
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Renamed formats `src/formats/serp-base-tokens-ts.js` > `serp-base-tokens-js.js`, `serp-colors-ts.js` > `serp-colors-js.js` and `serp-themes-ts.js` > `serp-themes-js.js`
 - New format `src/formats/serp-font-js.js`
@@ -1478,8 +1408,6 @@ SERP outputs switch from TypeScript to plain JS modules with default exports, an
 - Moved `src/properties/web/static-pages/components/button.ts` and `icon-button.ts` > `src/properties/web/shared-components/`
 - `serp-style-dictionary.config.js`: builds JS instead of TS and adds the font, full font stack, button and icon-button outputs
 - `static-pages-dictionary.config.js`: reads components from `shared-components` too, and splits font setup and typestack sections
-
-</details>
 
 ## ✨ [0.19.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.19.0) - 2026.04.17
 
@@ -1550,8 +1478,7 @@ SERP moves off the legacy `sds-*` token set onto the shared `ds-*` tokens, with 
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New config `duckai-style-dictionary.config.js`, added to the `build:dictionary`, `lint` and `lint:fix` package scripts
 - New formats `src/formats/serp-base-tokens-ts.js`, `serp-colors-ts.js`, `serp-themes-ts.js` and `duckai-extracolors-ts.js`
@@ -1562,8 +1489,6 @@ SERP moves off the legacy `sds-*` token set onto the shared `ds-*` tokens, with 
 - Removed `src/properties/web/serp/sds-semantic.ts`, `sds-spacing.ts` and `sds-typography.ts`
 - Moved `src/properties/web/static-pages/spacing.ts` > `src/properties/web/base/spacing.ts`, and `src/properties/web/base/typography.ts` > `src/properties/web/static-pages/typography.ts`
 - New properties `src/properties/web/duckai/colors.ts`, `src/properties/web/duckai/box-shadow.ts` and `src/properties/web/serp/colors.ts`
-
-</details>
 
 ## ✨ [0.18.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.18.0) - 2026.04.17
 
@@ -1587,14 +1512,11 @@ Static-pages motif colors move out of `theme-colors.scss` into one file per moti
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New format `src/formats/sp-motif-colors-classes.js`
 - `src/formats/sp-theme-colors-classes.js`: no longer emits motif scopes
 - `static-pages-dictionary.config.js`: generates one `motif-<name>.scss` entry per motif found in the motif color source, and drops the `theme-and-motif.json` output
-
-</details>
 
 ## ✨ [0.17.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.17.0) - 2026.03.25
 
@@ -1621,13 +1543,10 @@ Static-pages component files (`button.scss`, `icon-button.scss`, `tabs.scss`) no
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `src/formats/sp-component-scss.js`: wraps component tokens in `@mixin <componentNameCamel>` instead of `.<component-name>`
 - `static-pages-dictionary.config.js`: adds the `static-pages/theme-and-motif.json` output (`json/flat`, filtered to `theme-colors` and `motif-colors` sources)
-
-</details>
 
 ## ✨ [0.16.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.16.0) - 2026.03.02
 
@@ -1647,13 +1566,10 @@ Static-pages component files (`button.scss`, `icon-button.scss`, `tabs.scss`) no
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Moved the theme- and motif-only colors from `src/properties/web/base/colors.ts` to a new `src/properties/web/theme/colors.ts`
 - `static-pages-dictionary.config.js`: the `colors.scss` output excludes tokens from `theme/colors`
-
-</details>
 
 ## ✨ [0.15.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.15.0) - 2026.02.28
 
@@ -1685,12 +1601,9 @@ Eggshell 100 is now `#181817`, which also changes the dark surface canvas and pr
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `src/formats/sp-component-scss.js`: always sets `outputReferences: false`
-
-</details>
 
 ## ✨ [0.14.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.14.0) - 2026.02.27
 
@@ -1725,8 +1638,7 @@ Static pages get four new SCSS outputs for base colors, spacing, typography and 
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New format `src/formats/sp-base-tokens.js`
 - Renamed formats `component-scss.js` > `sp-component-scss.js`, `breakpoints-scss.js` > `sp-breakpoints-scss.js`, `themed-json.js` > `serp-themed-json.js` and `onboarding-theme-classes.js` > `css-onboarding-theme-classes.js`
@@ -1735,8 +1647,6 @@ Static pages get four new SCSS outputs for base colors, spacing, typography and 
 - `desktop-browsers-dictionary.config.js`: builds `desktop-browsers/onboarding.css`, and filters the base color and onboarding tokens out of `tokens.css`
 - `static-pages-dictionary.config.js`: adds the `colors.scss`, `spacing.scss`, `typography.scss` and `zindexes.scss` outputs, and stops using references in `theme-colors.scss`
 - `serp-style-dictionary.config.js`: uses the renamed `serp-themed-json.js` format
-
-</details>
 
 ## ✨ [0.13.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.13.0) - 2026.02.25
 
@@ -1821,15 +1731,12 @@ Adds a standalone onboarding color theme for desktop browsers, `build/desktop-br
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New config `onboarding-dictionary.config.js`: builds `desktop-browsers/onboarding.css` from the base colors and the new onboarding properties
 - New format `src/formats/onboarding-theme-classes.js`
 - New source properties `src/properties/web/desktop-browsers/onboarding.ts`
 - `package.json`: `build:dictionary`, `lint` and `lint:fix` now include the onboarding config
-
-</details>
 
 ## ✨ [0.11.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.11.0) - 2026.02.17
 
@@ -1960,13 +1867,10 @@ Breakpoints now ship as SCSS variables in `build/static-pages/breakpoints.scss`,
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New format `src/formats/breakpoints-scss.js`
 - `static-pages-dictionary.config.js`: registers the breakpoints format and builds `static-pages/breakpoints.scss`
-
-</details>
 
 ## ✨ [0.7.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.7.0) - 2026.01.27
 
@@ -1985,13 +1889,10 @@ Adds icon button tokens and an early set of tab tokens for static pages, each wi
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New source properties `src/properties/web/static-pages/components/icon-button.ts` and `tabs.ts`
 - `src/formats/component-scss.js`: matches kebab-case component file names (`icon-button`) to camelCase token paths (`iconButton`)
-
-</details>
 
 ## ✨ [0.6.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.6.0) - 2026.01.22
 
@@ -2075,8 +1976,7 @@ Static pages move to the rebrand: new color palettes, light and dark themes with
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New `clean` script (`rm -rf dist && rm -rf build`), which `build` now runs first
 - New formats `src/formats/component-scss.js` and `src/formats/sp-theme-colors-classes.js`
@@ -2085,19 +1985,14 @@ Static pages move to the rebrand: new color palettes, light and dark themes with
 - `static-pages-dictionary.config.js`: adds the theme and static-pages component sources, builds `theme-colors.scss`, and generates one SCSS file per component in `static-pages/components/`
 - `serp-style-dictionary.config.js` and `desktop-browsers-dictionary.config.js`: read the SDS sources from their new `serp/` path
 
-</details>
-
 ## ✨ [0.4.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.4.0) - 2026.01.13
 
 Desktop browser theme variables in `build/desktop-browsers/tokens.css` are now declared on `:root, :host`, so they also apply inside shadow DOM. Token names and values are unchanged ([#3](https://github.com/duckduckgo/design-tokens/pull/3)).
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New format `src/formats/css-variables-shadow-dom.js`: outputs CSS variables under both `:root` and `:host`
 - `desktop-browsers-dictionary.config.js`: registers the shadow DOM format and uses it for `desktop-browsers/tokens.css` in place of the built-in `css/variables`
-
-</details>
 
 ## ✨ [0.3.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.3.0) - 2026.01.06
 
@@ -2142,13 +2037,10 @@ Desktop browser theme colors now come from the `theme-variables-i07` Figma expor
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `scripts/convert-figma-theme-export-to-tokens.ts`: reads the new export layout, where each theme is a flat map with mode-prefixed variable names (`DarkAccentPrimary`) instead of separate `Light`/`Dark` objects
 - `src/properties/web/desktop-browsers/theme.ts` regenerated from the new export
-
-</details>
 
 ## ✨ [0.2.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.2.0) - 2025.12.09
 
@@ -2168,14 +2060,11 @@ Desktop browser theme colors are renamed from `--ds-color-*` to `--ds-color-them
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - `scripts/convert-figma-theme-export-to-tokens.ts`: nests generated tokens under `color-theme` instead of `color`
 - `src/properties/web/desktop-browsers/theme.ts` regenerated with the new prefix
 - Added `LICENSE.md` and removed the old `CHANGELOG.md`
-
-</details>
 
 ## ✨ [0.1.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.1.0) - 2025.12.01
 
@@ -2213,8 +2102,7 @@ First release built by the new release workflow, so compiled `build/` outputs sh
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - New devDependencies: `@types/node` ^24.10.1, `commander` ^14.0.2, `es-toolkit` ^1.42.0
 - New CI workflows: `.github/workflows/release.yml` (builds and tags releases) and `.github/workflows/test.yml` (runs `npm ci` and `npm run build`)
@@ -2224,14 +2112,11 @@ First release built by the new release workflow, so compiled `build/` outputs sh
 - `serp-style-dictionary.config.js`, `static-pages-dictionary.config.js`: read from `dist/src/` after `tsconfig.json` started compiling `scripts/` too
 - `package.json` scripts: `build:dictionary` uses the renamed desktop config, and `lint`/`lint:fix` now cover `scripts/` and all three configs
 
-</details>
-
 ## ✨ [0.0.0](https://github.com/duckduckgo/design-tokens/releases/tag/v0.0.0) - 2025.11.06
 
 Initial release of the design tokens repo, built with Style Dictionary. It defines SERP base tokens for colors, semantic colors, spacing, radius, z-index and typography (font sizes and component fonts), and builds them to SCSS and JSON for SERP, including a light/dark themed JSON, and for static pages ([#5](https://github.com/duckduckgo/design-tokens/pull/5), [#7](https://github.com/duckduckgo/design-tokens/pull/7), [#10](https://github.com/duckduckgo/design-tokens/pull/10), [#12](https://github.com/duckduckgo/design-tokens/pull/12), [#13](https://github.com/duckduckgo/design-tokens/pull/13)). This tag doesn't include compiled `build/` outputs.
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Node 22
 - devDependencies: `style-dictionary` ^4.3.0, `typescript` ^5.7.3, `eslint` ^9.20.1, `typescript-eslint` ^8.24.1, `prettier` ^3.5.1, `@duckduckgo/eslint-config`
@@ -2240,5 +2125,3 @@ Initial release of the design tokens repo, built with Style Dictionary. It defin
 - New source properties `src/properties/web/base/sds-colors.ts`, `sds-semantic.ts`, `sds-spacing.ts`, `sds-typography.ts`
 - `package.json` scripts: `build` (lint, `tsc`, then `build:dictionary`), `build:dictionary`, `lint`, `lint:fix`
 - Added `.github/CODEOWNERS` and a PR template
-
-</details>
