@@ -2,6 +2,31 @@
 
 Generated from release tags. Each section expands to show token-level changes.
 
+## ✨ [1.4.0](https://github.com/duckduckgo/design-tokens/releases/tag/v1.4.0) - 2026.12.10
+
+SERP `title-01` and `title-02` now use normal letter spacing instead of narrow, so their letter spacing goes from `-1px` to `0`. CI now runs a build output test after every build ([#57](https://github.com/duckduckgo/design-tokens/pull/57)).
+
+### Token Updates
+
+#### SERP
+
+<details>
+<summary>♻️ Updated values (4)</summary>
+
+- `--ds-font-title-01-letter-spacing` (font.js): `var(--ds-font-letter-spacing-narrow)` > `var(--ds-font-letter-spacing-normal)`
+- `--ds-font-title-02-letter-spacing` (font.js): `var(--ds-font-letter-spacing-narrow)` > `var(--ds-font-letter-spacing-normal)`
+- `ds-font-title-01-letter-spacing` (tokens.json): `-1px` > `0`
+- `ds-font-title-02-letter-spacing` (tokens.json): `-1px` > `0`
+
+</details>
+
+#### 🛠️ Dev updates
+
+- CI: `test.yml` runs `npm test` after the build
+- `test` script is now `node --test scripts/*.test.js`
+- New test `scripts/build-output.test.js`
+- `src/properties/web/serp/typography.ts`: `title-01` and `title-02` switch to normal letter spacing
+
 ## ✨ [1.3.0](https://github.com/duckduckgo/design-tokens/releases/tag/v1.3.0) - 2026.11.25
 
 Buttons now have min-height tokens for every size (`xxs` 28px through `lg` 48px) on SERP and Static Pages. The `lg` button label now uses `label-01` typography, so its font size and line height go from 16px to 18px.
