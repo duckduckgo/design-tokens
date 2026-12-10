@@ -55,9 +55,9 @@ Semantic tokens have a contextual name that communicates their intended purpose.
 
 Examples
 
-- `ds-color-primary`
-- `ds-color-disabled-text-color`
-- `ds-color-page-background`
+- `ds-theme-light-accent-primary`
+- `ds-theme-light-text-primary`
+- `ds-theme-light-surface-canvas`
 
 ### Component Tokens
 
@@ -71,7 +71,7 @@ These are hyper-specific tokens relating to a single component and its various v
 
 **Examples:**
 - `ds-color-white`
-- `ds-color-mandarin-400`
+- `ds-color-mandarin-40`
 - `ds-radius-x04`
 - `ds-font-family-display`
 
