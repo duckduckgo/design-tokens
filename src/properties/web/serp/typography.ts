@@ -9,7 +9,7 @@ const serpTypography: DesignToken = {
                 $value: '{font.family.display}',
             },
             letterSpacing: {
-                $value: '{font.letterSpacing.narrow}',
+                $value: '{font.letterSpacing.normal}',
             },
             lineHeight: {
                 $value: '32px',
@@ -26,7 +26,7 @@ const serpTypography: DesignToken = {
                 $value: '{font.family.display}',
             },
             letterSpacing: {
-                $value: '{font.letterSpacing.narrow}',
+                $value: '{font.letterSpacing.normal}',
             },
             lineHeight: {
                 $value: '24px',

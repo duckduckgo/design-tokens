@@ -101,16 +101,13 @@ Short summary: one or two sentences on what this release means for consumers, in
 
 </details>
 
-<details>
-<summary>🛠️ Dev updates</summary>
+#### 🛠️ Dev updates
 
 - Node 22 > 24
 - `style-dictionary` ^4.3.0 > ^5.5.3
 - New format `src/formats/apple-shared-color-palette-swift.js`
 - Renamed transform `serp-size-rem.js` > `serp-font-rem.js`
 - `serp-style-dictionary.config.js`: registers the font rem transform
-
-</details>
 ```
 
 Rules:
@@ -129,7 +126,7 @@ Rules:
     - Under the new platform's heading, add one ♻️ bullet: `Moved from build/desktop-browsers/ (N tokens, values unchanged)`.
     - List only the tokens whose names or values actually differ.
     - Leave out the old platform's heading.
-- **Dev updates**: one 🛠️ `<details>` after all the platforms, not split by platform. List these first: Node (`node` / `engines`), dependency and devDependency additions, removals and version changes, and CI workflow changes. Skip the `version` bump itself. Then list new, removed or renamed files under `src/formats/` and `src/transforms/`, new or changed `*-dictionary.config.js` (say what changed in one clause), new build scripts in `scripts/` or `package.json` scripts, and source-property file moves (`src/properties/`). An added path paired with a removed path that has similar contents is a move or rename, so say so. If there are none, omit the section.
+- **Dev updates**: one `#### 🛠️ Dev updates` heading after all the platforms, at the same level as the platform headings (not nested inside one), followed by a plain bulleted list with no `<details>` wrapper. Don't split it by platform. Keep it at `####` even when there is no `### Token Updates`. List these first: Node (`node` / `engines`), dependency and devDependency additions, removals and version changes, and CI workflow changes. Skip the `version` bump itself. Then list new, removed or renamed files under `src/formats/` and `src/transforms/`, new or changed `*-dictionary.config.js` (say what changed in one clause), new build scripts in `scripts/` or `package.json` scripts, and source-property file moves (`src/properties/`). An added path paired with a removed path that has similar contents is a move or rename, so say so. If there are none, omit the section.
 - Values are copied exactly as built. Don't round or reformat them.
 
 ## Step 4: Put it in the file

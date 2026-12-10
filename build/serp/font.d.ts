@@ -1,7 +1,7 @@
 // Do not edit directly, this file was auto-generated.
 // Source: https://github.com/duckduckgo/design-tokens
-// Version: 1.3.0
-// Last updated: November 25, 2026 at 08:47 PM
+// Version: 1.4.0
+// Last updated: December 10, 2026 at 05:57 PM
 
 declare module '@duckduckgo/design-tokens/build/serp/font' {
     export type DSFontKeys =
@@ -93,7 +93,6 @@ declare module '@duckduckgo/design-tokens/build/serp/font' {
         | 'var(--ds-font-letter-spacing-normal)'
         | 'var(--ds-font-weight-bold)'
         | 'var(--ds-font-family-display)'
-        | 'var(--ds-font-letter-spacing-narrow)'
         | 'var(--ds-font-weight-normal)';
     const dsFont: Record<DSFontKeys, DSFontValues>;
     export default dsFont;

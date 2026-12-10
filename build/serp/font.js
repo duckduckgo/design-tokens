@@ -1,8 +1,8 @@
 
 // Do not edit directly, this file was auto-generated.
 // Source: https://github.com/duckduckgo/design-tokens
-// Version: 1.3.0
-// Last updated: November 25, 2026 at 08:47 PM
+// Version: 1.4.0
+// Last updated: December 10, 2026 at 05:57 PM
 
 const dsFont = {
     /** FONT SETUP */
@@ -52,10 +52,10 @@ const dsFont = {
     '--ds-font-label-04-letter-spacing': "var(--ds-font-letter-spacing-normal)",
     '--ds-font-label-04-weight': "var(--ds-font-weight-bold)",
     '--ds-font-title-01-font-family': "var(--ds-font-family-display)",
-    '--ds-font-title-01-letter-spacing': "var(--ds-font-letter-spacing-narrow)",
+    '--ds-font-title-01-letter-spacing': "var(--ds-font-letter-spacing-normal)",
     '--ds-font-title-01-weight': "var(--ds-font-weight-normal)",
     '--ds-font-title-02-font-family': "var(--ds-font-family-display)",
-    '--ds-font-title-02-letter-spacing': "var(--ds-font-letter-spacing-narrow)",
+    '--ds-font-title-02-letter-spacing': "var(--ds-font-letter-spacing-normal)",
     '--ds-font-title-02-weight': "var(--ds-font-weight-normal)",
     '--ds-font-headline-font-family': "var(--ds-font-family-product)",
     '--ds-font-headline-letter-spacing': "var(--ds-font-letter-spacing-normal)",
